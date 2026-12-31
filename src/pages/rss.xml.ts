@@ -24,7 +24,7 @@ const posts = [
   },
 ];
 
-export const get = () =>
+export const GET = () =>
   rss({
     title: `Yoav Ganbar's blog`,
     description: 'A Blog by Yoav Ganbar, AKA HamatoYogi',
